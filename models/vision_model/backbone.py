@@ -112,9 +112,11 @@ class Backbone(BackboneBase):
         return_interm_layers: bool,
         dilation: bool,
     ):
+        # Always trained from cfg.MODEL.WEIGHT (a CG-STVG checkpoint that already
+        # includes the backbone weights), so no ImageNet-pretrained init needed.
         backbone = getattr(torchvision.models, name)(
             replace_stride_with_dilation=[False, False, dilation],
-            pretrained=True,
+            pretrained=False,
             norm_layer=FrozenBatchNorm2d,
         )
         num_channels = 512 if name in ("resnet18", "resnet34") else 2048
@@ -134,12 +136,11 @@ class GroupNormBackbone(BackboneBase):
             "resnet50-gn": ("resnet50", "/checkpoint/szagoruyko/imagenet/22014122/checkpoint.pth"),
             "resnet101-gn": ("resnet101", "/checkpoint/szagoruyko/imagenet/22080524/checkpoint.pth"),
         }
+        # Always trained from cfg.MODEL.WEIGHT (a CG-STVG checkpoint that already
+        # includes the backbone weights), so no ImageNet-pretrained init needed.
         backbone = getattr(torchvision.models, name_map[name][0])(
             replace_stride_with_dilation=[False, False, dilation], pretrained=False, norm_layer=GroupNorm32
         )
-        checkpoint = torch.load(name_map[name][1], map_location="cpu")
-        state_dict = {k[7:]: p for k, p in checkpoint["model"].items()}
-        backbone.load_state_dict(state_dict)
         num_channels = 512 if name_map[name][0] in ("resnet18", "resnet34") else 2048
         super().__init__(backbone, train_backbone, num_channels, return_interm_layers)
 

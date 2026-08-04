@@ -763,7 +763,7 @@ model_paths = {
 }
 
 
-def vidswin_model(model_name: AnyStr, model_path: AnyStr = None):
+def vidswin_model(model_name: AnyStr, model_path: AnyStr = None, pretrained: bool = True):
     assert model_name in configs.keys(), f"Model name '{model_name}' not in {configs.keys()}"
     assert model_path is None or (model_path in model_paths.keys() or os.path.exists(model_path)), \
         f"The specified model_path '{model_path}' is invalid. It must either be an existing file path or " \
@@ -771,7 +771,7 @@ def vidswin_model(model_name: AnyStr, model_path: AnyStr = None):
     if model_path is not None:
         if model_path in model_paths:
             model_path = model_paths[model_path]
-    return VideoSwinTransformerBackbone(True, model_path, True, **configs[model_name])
+    return VideoSwinTransformerBackbone(pretrained, model_path, True, **configs[model_name])
 
 
 if __name__ == '__main__':

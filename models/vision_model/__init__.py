@@ -8,17 +8,17 @@ def build_vis_encoder(cfg):
     backbone_name = cfg.MODEL.VISION_BACKBONE.NAME
     if backbone_name in ("resnet50-gn", "resnet101-gn"):
         backbone = GroupNormBackbone(
-            backbone_name, 
-            train_backbone, 
-            False, 
-            cfg.MODEL.VISION_BACKBONE.DILATION
+            backbone_name,
+            train_backbone,
+            False,
+            cfg.MODEL.VISION_BACKBONE.DILATION,
         )
     else:
         backbone = Backbone(
-            backbone_name, 
-            train_backbone, 
-            False, 
-            cfg.MODEL.VISION_BACKBONE.DILATION
+            backbone_name,
+            train_backbone,
+            False,
+            cfg.MODEL.VISION_BACKBONE.DILATION,
         )
     model = Joiner(backbone, position_embedding)
     model.num_channels = backbone.num_channels

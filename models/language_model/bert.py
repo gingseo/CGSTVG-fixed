@@ -6,7 +6,7 @@ from torch import nn
 from utils.video_list import NestedTensor
 
 from pytorch_pretrained_bert.modeling import BertModel
-from transformers import RobertaModel, RobertaTokenizerFast
+from transformers import RobertaConfig, RobertaModel, RobertaTokenizerFast
 
 
 class BERT(nn.Module):
@@ -42,8 +42,12 @@ class BERT(nn.Module):
 class Roberta(nn.Module):
     def __init__(self, name, outdim, freeze=False) -> None:
         super().__init__()
-        self.body = RobertaModel.from_pretrained("model_zoo/roberta-base/")
-        self.tokenizer = RobertaTokenizerFast.from_pretrained(pretrained_model_name_or_path='model_zoo/roberta/')
+        # Always trained from cfg.MODEL.WEIGHT (a CG-STVG checkpoint that already
+        # includes the text encoder weights), so only the architecture (config)
+        # is needed here, not the roberta-base pretrained weights.
+        config = RobertaConfig.from_pretrained("model_zoo/roberta-base/")
+        self.body = RobertaModel(config)
+        self.tokenizer = RobertaTokenizerFast.from_pretrained(pretrained_model_name_or_path='model_zoo/roberta-base/')
 
         if freeze:
             for p in self.body.parameters():

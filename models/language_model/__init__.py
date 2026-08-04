@@ -17,6 +17,6 @@ def build_text_encoder(cfg):
         language_encoder = Roberta(
             cfg.MODEL.TEXT_MODEL.NAME,
             cfg.MODEL.CG.HIDDEN,
-            cfg.MODEL.TEXT_MODEL.FREEZE
+            cfg.MODEL.TEXT_MODEL.FREEZE,
         )
     return language_encoder

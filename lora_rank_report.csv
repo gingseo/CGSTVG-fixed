@@ -1,0 +1,338 @@
+key,module,kind,lr_group,shape,full_rank,fro_norm,stable_rank,eff_rank_90,eff_rank_90_ratio,eff_rank_95,eff_rank_95_ratio
+ground_decoder.decoder.bbox_embed.layers.0.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.2033469676971436,5.950503826141357,56,0.21875,85,0.33203125
+ground_decoder.decoder.bbox_embed.layers.1.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,1.7491755485534668,4.350320816040039,56,0.21875,79,0.30859375
+ground_decoder.decoder.bbox_embed.layers.2.weight,ground_decoder,other,BASE_LR (stable),"(4, 256)",4,0.24282659590244293,2.9899423122406006,4,1.0,4,1.0
+ground_decoder.decoder.conf.layers.0.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,3.5289695262908936,3.5425992012023926,34,0.1328125,54,0.2109375
+ground_decoder.decoder.conf.layers.1.weight,ground_decoder,other,BASE_LR (stable),"(1, 256)",1,0.21610906720161438,1.0,1,1.0,1,1.0
+ground_decoder.decoder.conf2.layers.0.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,3.5751230716705322,3.3240792751312256,38,0.1484375,60,0.234375
+ground_decoder.decoder.conf2.layers.1.weight,ground_decoder,other,BASE_LR (stable),"(1, 256)",1,0.25098299980163574,1.0,1,1.0,1,1.0
+ground_decoder.decoder.fuse_linear.weight,ground_decoder,other,BASE_LR (stable),"(256, 512)",256,0.0007646906306035817,86.21229553222656,170,0.6640625,198,0.7734375
+ground_decoder.decoder.gf_mlp.layers.0.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.699923515319824,12.053733825683594,50,0.1953125,73,0.28515625
+ground_decoder.decoder.gf_mlp.layers.1.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.187486410140991,8.302828788757324,42,0.1640625,66,0.2578125
+ground_decoder.decoder.gf_mlp2.layers.0.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.9666218757629395,12.00167465209961,55,0.21484375,81,0.31640625
+ground_decoder.decoder.gf_mlp2.layers.1.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.7943854331970215,10.954818725585938,57,0.22265625,83,0.32421875
+ground_decoder.decoder.layers.0.ca2.attention.output.dense.weight,ground_decoder,BERT-style attn out_proj,BASE_LR (stable),"(256, 256)",256,0.0006921433960087597,58.72475051879883,129,0.50390625,155,0.60546875
+ground_decoder.decoder.layers.0.ca2.attention.self.key.weight,ground_decoder,BERT-style Wk,BASE_LR (stable),"(256, 256)",256,0.0006927617941983044,63.07875061035156,130,0.5078125,155,0.60546875
+ground_decoder.decoder.layers.0.ca2.attention.self.query.weight,ground_decoder,BERT-style Wq,BASE_LR (stable),"(256, 256)",256,0.0006953059346415102,63.951236724853516,129,0.50390625,155,0.60546875
+ground_decoder.decoder.layers.0.ca2.attention.self.value.weight,ground_decoder,BERT-style Wv,BASE_LR (stable),"(256, 256)",256,0.0006943660555407405,64.75365447998047,130,0.5078125,156,0.609375
+ground_decoder.decoder.layers.0.ca2.hidden_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0007039886550046504,63.6793327331543,130,0.5078125,156,0.609375
+ground_decoder.decoder.layers.0.ca2.memory_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0006994843715801835,64.70597839355469,131,0.51171875,156,0.609375
+ground_decoder.decoder.layers.0.ca2.output.dense.weight,ground_decoder,BERT-style FFN (down),BASE_LR (stable),"(256, 256)",256,0.0006926472997292876,60.71854782104492,130,0.5078125,155,0.60546875
+ground_decoder.decoder.layers.0.ca_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.780965805053711,6.713893413543701,28,0.109375,43,0.16796875
+ground_decoder.decoder.layers.0.ca_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.8463283777236938,2.0660948753356934,4,0.015625,5,0.01953125
+ground_decoder.decoder.layers.0.ca_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.9396119117736816,1.3526347875595093,7,0.02734375,19,0.07421875
+ground_decoder.decoder.layers.0.ca_qpos_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.6407289505004883,3.6127517223358154,7,0.02734375,11,0.04296875
+ground_decoder.decoder.layers.0.ca_qpos_sine_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.354239821434021,1.2230740785598755,2,0.0078125,3,0.01171875
+ground_decoder.decoder.layers.0.ca_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.0006919164443388581,63.69661331176758,130,0.5078125,155,0.60546875
+ground_decoder.decoder.layers.0.ca_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.4797873497009277,15.90474796295166,50,0.1953125,70,0.2734375
+ground_decoder.decoder.layers.0.cross_attn.out_proj.weight,ground_decoder,cross_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.4670653343200684,10.935816764831543,32,0.125,49,0.19140625
+ground_decoder.decoder.layers.0.linear1.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,3.1585817337036133,6.532975196838379,79,0.30859375,123,0.48046875
+ground_decoder.decoder.layers.0.linear2.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,3.026987075805664,11.283097267150879,86,0.3359375,126,0.4921875
+ground_decoder.decoder.layers.0.sa_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.003264042316004634,66.11457824707031,131,0.51171875,157,0.61328125
+ground_decoder.decoder.layers.0.sa_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.07088027149438858,1.0793788433074951,1,0.00390625,2,0.0078125
+ground_decoder.decoder.layers.0.sa_ktime_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.3660120964050293,1.60869300365448,5,0.01953125,7,0.02734375
+ground_decoder.decoder.layers.0.sa_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.0032605892047286034,66.98352813720703,132,0.515625,157,0.61328125
+ground_decoder.decoder.layers.0.sa_qpos_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.05129154399037361,1.4717823266983032,4,0.015625,6,0.0234375
+ground_decoder.decoder.layers.0.sa_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.2910856604576111,1.3092228174209595,4,0.015625,7,0.02734375
+ground_decoder.decoder.layers.0.sa_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,0.0032618651166558266,66.08480834960938,131,0.51171875,156,0.609375
+ground_decoder.decoder.layers.0.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,0.8154417276382446,1.4047164916992188,5,0.01953125,11,0.04296875
+ground_decoder.decoder.layers.0.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,1.2616386413574219,1.1298315525054932,2,0.0078125,7,0.02734375
+ground_decoder.decoder.layers.1.ca2.attention.output.dense.weight,ground_decoder,BERT-style attn out_proj,BASE_LR (stable),"(256, 256)",256,2.5174825191497803,8.036992073059082,32,0.125,51,0.19921875
+ground_decoder.decoder.layers.1.ca2.attention.self.key.weight,ground_decoder,BERT-style Wk,BASE_LR (stable),"(256, 256)",256,3.3728888034820557,8.48046875,33,0.12890625,50,0.1953125
+ground_decoder.decoder.layers.1.ca2.attention.self.query.weight,ground_decoder,BERT-style Wq,BASE_LR (stable),"(256, 256)",256,3.3376448154449463,6.5568718910217285,34,0.1328125,52,0.203125
+ground_decoder.decoder.layers.1.ca2.attention.self.value.weight,ground_decoder,BERT-style Wv,BASE_LR (stable),"(256, 256)",256,2.4231972694396973,9.346817970275879,35,0.13671875,51,0.19921875
+ground_decoder.decoder.layers.1.ca2.hidden_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.6991918087005615,8.924741744995117,51,0.19921875,81,0.31640625
+ground_decoder.decoder.layers.1.ca2.memory_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0006916100392118096,63.98295211791992,130,0.5078125,155,0.60546875
+ground_decoder.decoder.layers.1.ca2.output.dense.weight,ground_decoder,BERT-style FFN (down),BASE_LR (stable),"(256, 256)",256,2.7474124431610107,9.27630615234375,52,0.203125,80,0.3125
+ground_decoder.decoder.layers.1.ca_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.169330358505249,11.287894248962402,43,0.16796875,61,0.23828125
+ground_decoder.decoder.layers.1.ca_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.7731479406356812,3.004270553588867,5,0.01953125,5,0.01953125
+ground_decoder.decoder.layers.1.ca_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.9843690395355225,9.5026216506958,37,0.14453125,57,0.22265625
+ground_decoder.decoder.layers.1.ca_qpos_sine_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.2741708755493164,3.989091157913208,16,0.0625,24,0.09375
+ground_decoder.decoder.layers.1.ca_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.0006996718002483249,65.00210571289062,130,0.5078125,155,0.60546875
+ground_decoder.decoder.layers.1.ca_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.6320419311523438,13.58311653137207,48,0.1875,68,0.265625
+ground_decoder.decoder.layers.1.cross_attn.out_proj.weight,ground_decoder,cross_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.632739305496216,13.34257984161377,37,0.14453125,54,0.2109375
+ground_decoder.decoder.layers.1.linear1.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,2.77282452583313,8.05705451965332,77,0.30078125,119,0.46484375
+ground_decoder.decoder.layers.1.linear2.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,2.7391860485076904,13.714519500732422,80,0.3125,116,0.453125
+ground_decoder.decoder.layers.1.sa_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,4.0926737785339355,4.031444072723389,16,0.0625,26,0.1015625
+ground_decoder.decoder.layers.1.sa_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.892758369445801,1.953418254852295,5,0.01953125,8,0.03125
+ground_decoder.decoder.layers.1.sa_ktime_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.3458731174468994,2.296525239944458,8,0.03125,11,0.04296875
+ground_decoder.decoder.layers.1.sa_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.9683737754821777,2.946887254714966,12,0.046875,19,0.07421875
+ground_decoder.decoder.layers.1.sa_qpos_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.332808017730713,2.09262752532959,6,0.0234375,8,0.03125
+ground_decoder.decoder.layers.1.sa_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.3995323181152344,2.3082096576690674,7,0.02734375,11,0.04296875
+ground_decoder.decoder.layers.1.sa_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.7138969898223877,4.984415531158447,26,0.1015625,45,0.17578125
+ground_decoder.decoder.layers.1.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,6.435407638549805,8.783293724060059,58,0.2265625,90,0.3515625
+ground_decoder.decoder.layers.1.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,3.0907068252563477,8.136144638061523,40,0.15625,62,0.2421875
+ground_decoder.decoder.layers.2.ca2.attention.output.dense.weight,ground_decoder,BERT-style attn out_proj,BASE_LR (stable),"(256, 256)",256,2.3803415298461914,10.470887184143066,40,0.15625,60,0.234375
+ground_decoder.decoder.layers.2.ca2.attention.self.key.weight,ground_decoder,BERT-style Wk,BASE_LR (stable),"(256, 256)",256,3.2417304515838623,8.518290519714355,36,0.140625,55,0.21484375
+ground_decoder.decoder.layers.2.ca2.attention.self.query.weight,ground_decoder,BERT-style Wq,BASE_LR (stable),"(256, 256)",256,3.181008815765381,5.7963433265686035,34,0.1328125,53,0.20703125
+ground_decoder.decoder.layers.2.ca2.attention.self.value.weight,ground_decoder,BERT-style Wv,BASE_LR (stable),"(256, 256)",256,2.288297653198242,9.557912826538086,41,0.16015625,61,0.23828125
+ground_decoder.decoder.layers.2.ca2.hidden_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.7340970039367676,9.039776802062988,51,0.19921875,82,0.3203125
+ground_decoder.decoder.layers.2.ca2.memory_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0006977134617045522,60.72019958496094,129,0.50390625,155,0.60546875
+ground_decoder.decoder.layers.2.ca2.output.dense.weight,ground_decoder,BERT-style FFN (down),BASE_LR (stable),"(256, 256)",256,2.6540069580078125,8.107587814331055,51,0.19921875,79,0.30859375
+ground_decoder.decoder.layers.2.ca_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.994553327560425,11.484293937683105,46,0.1796875,65,0.25390625
+ground_decoder.decoder.layers.2.ca_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.7672027349472046,2.681217670440674,5,0.01953125,6,0.0234375
+ground_decoder.decoder.layers.2.ca_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.7799291610717773,11.260936737060547,40,0.15625,60,0.234375
+ground_decoder.decoder.layers.2.ca_qpos_sine_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.93922758102417,4.553355693817139,18,0.0703125,25,0.09765625
+ground_decoder.decoder.layers.2.ca_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.0006989719695411623,61.81005096435547,130,0.5078125,155,0.60546875
+ground_decoder.decoder.layers.2.ca_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.4345099925994873,15.21528148651123,52,0.203125,73,0.28515625
+ground_decoder.decoder.layers.2.cross_attn.out_proj.weight,ground_decoder,cross_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.3536534309387207,10.883625030517578,38,0.1484375,57,0.22265625
+ground_decoder.decoder.layers.2.linear1.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,2.585460901260376,8.981613159179688,84,0.328125,125,0.48828125
+ground_decoder.decoder.layers.2.linear2.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,2.5387208461761475,11.70810604095459,77,0.30078125,115,0.44921875
+ground_decoder.decoder.layers.2.sa_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,4.062605857849121,3.5357112884521484,18,0.0703125,30,0.1171875
+ground_decoder.decoder.layers.2.sa_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.131471633911133,1.643657922744751,5,0.01953125,7,0.02734375
+ground_decoder.decoder.layers.2.sa_ktime_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.1871719360351562,2.4735963344573975,8,0.03125,11,0.04296875
+ground_decoder.decoder.layers.2.sa_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.463071823120117,3.937653064727783,15,0.05859375,25,0.09765625
+ground_decoder.decoder.layers.2.sa_qpos_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.518242359161377,3.0587384700775146,7,0.02734375,9,0.03515625
+ground_decoder.decoder.layers.2.sa_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.5932514667510986,1.8444265127182007,7,0.02734375,11,0.04296875
+ground_decoder.decoder.layers.2.sa_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.4769110679626465,6.295543193817139,32,0.125,50,0.1953125
+ground_decoder.decoder.layers.2.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,6.391836166381836,6.530452728271484,66,0.2578125,99,0.38671875
+ground_decoder.decoder.layers.2.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.9167277812957764,8.38850212097168,41,0.16015625,63,0.24609375
+ground_decoder.decoder.layers.3.ca2.attention.output.dense.weight,ground_decoder,BERT-style attn out_proj,BASE_LR (stable),"(256, 256)",256,2.4222073554992676,9.451102256774902,42,0.1640625,63,0.24609375
+ground_decoder.decoder.layers.3.ca2.attention.self.key.weight,ground_decoder,BERT-style Wk,BASE_LR (stable),"(256, 256)",256,3.147906541824341,9.067465782165527,38,0.1484375,57,0.22265625
+ground_decoder.decoder.layers.3.ca2.attention.self.query.weight,ground_decoder,BERT-style Wq,BASE_LR (stable),"(256, 256)",256,3.0461995601654053,7.13827657699585,34,0.1328125,53,0.20703125
+ground_decoder.decoder.layers.3.ca2.attention.self.value.weight,ground_decoder,BERT-style Wv,BASE_LR (stable),"(256, 256)",256,2.3445911407470703,7.659079551696777,42,0.1640625,63,0.24609375
+ground_decoder.decoder.layers.3.ca2.hidden_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.7906899452209473,9.245677947998047,47,0.18359375,77,0.30078125
+ground_decoder.decoder.layers.3.ca2.memory_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0006886633345857263,64.63638305664062,130,0.5078125,155,0.60546875
+ground_decoder.decoder.layers.3.ca2.output.dense.weight,ground_decoder,BERT-style FFN (down),BASE_LR (stable),"(256, 256)",256,2.6561014652252197,5.8326520919799805,47,0.18359375,74,0.2890625
+ground_decoder.decoder.layers.3.ca_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.023820161819458,11.769848823547363,46,0.1796875,65,0.25390625
+ground_decoder.decoder.layers.3.ca_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.4636491537094116,3.146646499633789,4,0.015625,6,0.0234375
+ground_decoder.decoder.layers.3.ca_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.833550214767456,7.337646484375,37,0.14453125,56,0.21875
+ground_decoder.decoder.layers.3.ca_qpos_sine_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.9202595949172974,4.867297172546387,18,0.0703125,25,0.09765625
+ground_decoder.decoder.layers.3.ca_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.000695707043632865,64.9468994140625,130,0.5078125,155,0.60546875
+ground_decoder.decoder.layers.3.ca_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.328305959701538,14.004861831665039,50,0.1953125,70,0.2734375
+ground_decoder.decoder.layers.3.cross_attn.out_proj.weight,ground_decoder,cross_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.2578771114349365,9.334307670593262,35,0.13671875,52,0.203125
+ground_decoder.decoder.layers.3.linear1.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,2.519535541534424,8.440290451049805,77,0.30078125,117,0.45703125
+ground_decoder.decoder.layers.3.linear2.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,2.379643201828003,11.779607772827148,76,0.296875,113,0.44140625
+ground_decoder.decoder.layers.3.sa_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.3540403842926025,4.588515758514404,25,0.09765625,39,0.15234375
+ground_decoder.decoder.layers.3.sa_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.2883856296539307,2.615875244140625,6,0.0234375,8,0.03125
+ground_decoder.decoder.layers.3.sa_ktime_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.0851833820343018,2.1375701427459717,8,0.03125,12,0.046875
+ground_decoder.decoder.layers.3.sa_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.344744920730591,4.322808265686035,19,0.07421875,30,0.1171875
+ground_decoder.decoder.layers.3.sa_qpos_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.934481143951416,2.147088050842285,6,0.0234375,9,0.03515625
+ground_decoder.decoder.layers.3.sa_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.883484363555908,2.568387746810913,10,0.0390625,14,0.0546875
+ground_decoder.decoder.layers.3.sa_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.0405983924865723,7.803218841552734,32,0.125,49,0.19140625
+ground_decoder.decoder.layers.3.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,5.631911277770996,11.317337036132812,77,0.30078125,111,0.43359375
+ground_decoder.decoder.layers.3.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.62420916557312,8.692156791687012,40,0.15625,61,0.23828125
+ground_decoder.decoder.layers.4.ca2.attention.output.dense.weight,ground_decoder,BERT-style attn out_proj,BASE_LR (stable),"(256, 256)",256,2.3816306591033936,7.8601298332214355,37,0.14453125,58,0.2265625
+ground_decoder.decoder.layers.4.ca2.attention.self.key.weight,ground_decoder,BERT-style Wk,BASE_LR (stable),"(256, 256)",256,3.37014102935791,9.152325630187988,38,0.1484375,56,0.21875
+ground_decoder.decoder.layers.4.ca2.attention.self.query.weight,ground_decoder,BERT-style Wq,BASE_LR (stable),"(256, 256)",256,3.364910364151001,6.471630573272705,33,0.12890625,51,0.19921875
+ground_decoder.decoder.layers.4.ca2.attention.self.value.weight,ground_decoder,BERT-style Wv,BASE_LR (stable),"(256, 256)",256,2.411879062652588,5.988296031951904,39,0.15234375,59,0.23046875
+ground_decoder.decoder.layers.4.ca2.hidden_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.9141242504119873,9.385863304138184,46,0.1796875,76,0.296875
+ground_decoder.decoder.layers.4.ca2.memory_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0006976703880354762,62.30521011352539,130,0.5078125,155,0.60546875
+ground_decoder.decoder.layers.4.ca2.output.dense.weight,ground_decoder,BERT-style FFN (down),BASE_LR (stable),"(256, 256)",256,2.546731472015381,5.547004699707031,43,0.16796875,70,0.2734375
+ground_decoder.decoder.layers.4.ca_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.1072311401367188,12.439042091369629,46,0.1796875,66,0.2578125
+ground_decoder.decoder.layers.4.ca_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.543230414390564,2.3796093463897705,5,0.01953125,7,0.02734375
+ground_decoder.decoder.layers.4.ca_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.870420455932617,8.877972602844238,39,0.15234375,59,0.23046875
+ground_decoder.decoder.layers.4.ca_qpos_sine_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.033806562423706,3.950031042098999,16,0.0625,24,0.09375
+ground_decoder.decoder.layers.4.ca_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.0006838545668870211,64.62891387939453,130,0.5078125,156,0.609375
+ground_decoder.decoder.layers.4.ca_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.337860584259033,13.954195976257324,50,0.1953125,70,0.2734375
+ground_decoder.decoder.layers.4.cross_attn.out_proj.weight,ground_decoder,cross_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.203132152557373,8.034262657165527,32,0.125,49,0.19140625
+ground_decoder.decoder.layers.4.linear1.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,2.0562174320220947,6.573853015899658,67,0.26171875,104,0.40625
+ground_decoder.decoder.layers.4.linear2.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,1.880919337272644,12.213884353637695,61,0.23828125,92,0.359375
+ground_decoder.decoder.layers.4.sa_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.71193528175354,4.148955821990967,24,0.09375,37,0.14453125
+ground_decoder.decoder.layers.4.sa_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.6405558586120605,2.264671802520752,4,0.015625,6,0.0234375
+ground_decoder.decoder.layers.4.sa_ktime_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.1165621280670166,2.415301561355591,9,0.03515625,12,0.046875
+ground_decoder.decoder.layers.4.sa_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.30661940574646,3.7761335372924805,19,0.07421875,29,0.11328125
+ground_decoder.decoder.layers.4.sa_qpos_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.7896671295166016,2.3026883602142334,6,0.0234375,8,0.03125
+ground_decoder.decoder.layers.4.sa_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.0142550468444824,2.4101791381835938,10,0.0390625,14,0.0546875
+ground_decoder.decoder.layers.4.sa_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.1426312923431396,8.51041316986084,34,0.1328125,51,0.19921875
+ground_decoder.decoder.layers.4.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,6.068263053894043,10.33090877532959,83,0.32421875,118,0.4609375
+ground_decoder.decoder.layers.4.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.677165985107422,12.778494834899902,46,0.1796875,68,0.265625
+ground_decoder.decoder.layers.5.ca2.attention.output.dense.weight,ground_decoder,BERT-style attn out_proj,BASE_LR (stable),"(256, 256)",256,2.3557796478271484,7.38198709487915,34,0.1328125,54,0.2109375
+ground_decoder.decoder.layers.5.ca2.attention.self.key.weight,ground_decoder,BERT-style Wk,BASE_LR (stable),"(256, 256)",256,3.382455348968506,7.473303318023682,37,0.14453125,55,0.21484375
+ground_decoder.decoder.layers.5.ca2.attention.self.query.weight,ground_decoder,BERT-style Wq,BASE_LR (stable),"(256, 256)",256,3.2602970600128174,7.467737197875977,30,0.1171875,48,0.1875
+ground_decoder.decoder.layers.5.ca2.attention.self.value.weight,ground_decoder,BERT-style Wv,BASE_LR (stable),"(256, 256)",256,2.3068130016326904,7.284252643585205,42,0.1640625,63,0.24609375
+ground_decoder.decoder.layers.5.ca2.hidden_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.7512917518615723,7.147253513336182,44,0.171875,74,0.2890625
+ground_decoder.decoder.layers.5.ca2.memory_intermediate.dense.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0006923562032170594,63.572052001953125,130,0.5078125,156,0.609375
+ground_decoder.decoder.layers.5.ca2.output.dense.weight,ground_decoder,BERT-style FFN (down),BASE_LR (stable),"(256, 256)",256,2.4072165489196777,4.098716735839844,35,0.13671875,59,0.23046875
+ground_decoder.decoder.layers.5.ca_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.951066493988037,12.524596214294434,48,0.1875,68,0.265625
+ground_decoder.decoder.layers.5.ca_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.574729323387146,2.3351635932922363,5,0.01953125,6,0.0234375
+ground_decoder.decoder.layers.5.ca_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.7210240364074707,9.563488006591797,37,0.14453125,58,0.2265625
+ground_decoder.decoder.layers.5.ca_qpos_sine_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.9178998470306396,4.121516227722168,17,0.06640625,24,0.09375
+ground_decoder.decoder.layers.5.ca_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,0.0007034714799374342,64.91435241699219,129,0.50390625,155,0.60546875
+ground_decoder.decoder.layers.5.ca_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.3496248722076416,12.365065574645996,47,0.18359375,67,0.26171875
+ground_decoder.decoder.layers.5.cross_attn.out_proj.weight,ground_decoder,cross_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.1556339263916016,7.143226146697998,23,0.08984375,37,0.14453125
+ground_decoder.decoder.layers.5.linear1.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,1.4511680603027344,5.831871509552002,49,0.19140625,83,0.32421875
+ground_decoder.decoder.layers.5.linear2.weight,ground_decoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,1.3090932369232178,7.746622562408447,34,0.1328125,60,0.234375
+ground_decoder.decoder.layers.5.sa_kcontent_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.7999820709228516,3.5934841632843018,23,0.08984375,35,0.13671875
+ground_decoder.decoder.layers.5.sa_kpos_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,1.730977177619934,2.0030083656311035,5,0.01953125,7,0.02734375
+ground_decoder.decoder.layers.5.sa_ktime_proj.weight,ground_decoder,decoupled k-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.9484169483184814,2.2591593265533447,10,0.0390625,13,0.05078125
+ground_decoder.decoder.layers.5.sa_qcontent_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,3.783442974090576,3.169715642929077,15,0.05859375,24,0.09375
+ground_decoder.decoder.layers.5.sa_qpos_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.3528361320495605,2.424309492111206,6,0.0234375,8,0.03125
+ground_decoder.decoder.layers.5.sa_qtime_proj.weight,ground_decoder,decoupled q-proj (content/pos/time),BASE_LR (stable),"(256, 256)",256,2.9210615158081055,2.4649627208709717,11,0.04296875,14,0.0546875
+ground_decoder.decoder.layers.5.sa_v_proj.weight,ground_decoder,decoupled v-proj,BASE_LR (stable),"(256, 256)",256,2.2632038593292236,8.20073413848877,30,0.1171875,46,0.1796875
+ground_decoder.decoder.layers.5.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,6.129671096801758,12.82987117767334,81,0.31640625,116,0.453125
+ground_decoder.decoder.layers.5.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.7039921283721924,12.735820770263672,43,0.16796875,64,0.25
+ground_decoder.decoder.query_scale.layers.0.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,3.023822069168091,4.1455912590026855,36,0.140625,61,0.23828125
+ground_decoder.decoder.query_scale.layers.1.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,1.9045084714889526,6.146525859832764,37,0.14453125,55,0.21484375
+ground_decoder.decoder.ref_point_head.layers.0.weight,ground_decoder,other,BASE_LR (stable),"(256, 512)",256,0.5836490392684937,2.5812580585479736,4,0.015625,6,0.0234375
+ground_decoder.decoder.ref_point_head.layers.1.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.5561290383338928,4.286025524139404,12,0.046875,18,0.0703125
+ground_decoder.pos_fc.2.weight,ground_decoder,other,BASE_LR (stable),"(4, 256)",4,0.44207119941711426,1.8315315246582031,3,0.75,4,1.0
+ground_decoder.template_generator.anchor_proj.weight,ground_decoder,other,BASE_LR (stable),"(4, 256)",4,0.00012181503552710637,3.4217443466186523,4,1.0,4,1.0
+ground_decoder.template_generator.beta_proj.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0006943363696336746,64.86882781982422,130,0.5078125,156,0.609375
+ground_decoder.template_generator.content_proj.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0006937413709238172,64.53961181640625,130,0.5078125,155,0.60546875
+ground_decoder.template_generator.gamma_proj.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0006962973857298493,64.45478820800781,130,0.5078125,155,0.60546875
+ground_decoder.time_decoder.layers.0.cross_attn_image.in_proj_weight,ground_decoder,cross_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.421418309211731,7.968023777008057,54,0.2109375,86,0.3359375
+ground_decoder.time_decoder.layers.0.cross_attn_image.out_proj.weight,ground_decoder,cross_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.7704708576202393,4.887807369232178,25,0.09765625,42,0.1640625
+ground_decoder.time_decoder.layers.0.linear1.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(2048, 256)",256,2.1299943923950195,5.185571670532227,68,0.265625,122,0.4765625
+ground_decoder.time_decoder.layers.0.linear2.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(256, 2048)",256,2.0003116130828857,8.404622077941895,67,0.26171875,118,0.4609375
+ground_decoder.time_decoder.layers.0.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,0.6326479315757751,2.7988123893737793,11,0.04296875,15,0.05859375
+ground_decoder.time_decoder.layers.0.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.5651499629020691,1.7697808742523193,15,0.05859375,27,0.10546875
+ground_decoder.time_decoder.layers.1.cross_attn_image.in_proj_weight,ground_decoder,cross_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.524096131324768,13.583117485046387,66,0.2578125,97,0.37890625
+ground_decoder.time_decoder.layers.1.cross_attn_image.out_proj.weight,ground_decoder,cross_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.7605496048927307,5.8438239097595215,31,0.12109375,51,0.19921875
+ground_decoder.time_decoder.layers.1.linear1.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(2048, 256)",256,2.3921873569488525,8.270856857299805,67,0.26171875,118,0.4609375
+ground_decoder.time_decoder.layers.1.linear2.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(256, 2048)",256,2.2747719287872314,9.755049705505371,67,0.26171875,113,0.44140625
+ground_decoder.time_decoder.layers.1.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.4554646015167236,8.033973693847656,35,0.13671875,59,0.23046875
+ground_decoder.time_decoder.layers.1.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.7259382009506226,5.412185192108154,18,0.0703125,29,0.11328125
+ground_decoder.time_decoder.layers.2.cross_attn_image.in_proj_weight,ground_decoder,cross_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.5200601816177368,16.235570907592773,67,0.26171875,97,0.37890625
+ground_decoder.time_decoder.layers.2.cross_attn_image.out_proj.weight,ground_decoder,cross_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.7777765989303589,5.806595802307129,35,0.13671875,55,0.21484375
+ground_decoder.time_decoder.layers.2.linear1.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(2048, 256)",256,2.344921350479126,7.484738826751709,63,0.24609375,113,0.44140625
+ground_decoder.time_decoder.layers.2.linear2.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(256, 2048)",256,2.2188401222229004,9.742648124694824,75,0.29296875,122,0.4765625
+ground_decoder.time_decoder.layers.2.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.4008457660675049,7.992414474487305,43,0.16796875,71,0.27734375
+ground_decoder.time_decoder.layers.2.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.7866518497467041,6.188427925109863,22,0.0859375,33,0.12890625
+ground_decoder.time_decoder.layers.3.cross_attn_image.in_proj_weight,ground_decoder,cross_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.4904965162277222,15.717962265014648,69,0.26953125,100,0.390625
+ground_decoder.time_decoder.layers.3.cross_attn_image.out_proj.weight,ground_decoder,cross_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.7551602125167847,7.293792247772217,34,0.1328125,54,0.2109375
+ground_decoder.time_decoder.layers.3.linear1.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(2048, 256)",256,2.280062437057495,7.130032062530518,72,0.28125,122,0.4765625
+ground_decoder.time_decoder.layers.3.linear2.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(256, 2048)",256,2.0868208408355713,8.867050170898438,80,0.3125,129,0.50390625
+ground_decoder.time_decoder.layers.3.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.3733057975769043,8.56181526184082,47,0.18359375,75,0.29296875
+ground_decoder.time_decoder.layers.3.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.7616878747940063,5.888715744018555,27,0.10546875,43,0.16796875
+ground_decoder.time_decoder.layers.4.cross_attn_image.in_proj_weight,ground_decoder,cross_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.396741509437561,16.969579696655273,73,0.28515625,106,0.4140625
+ground_decoder.time_decoder.layers.4.cross_attn_image.out_proj.weight,ground_decoder,cross_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.7127629518508911,7.007526397705078,33,0.12890625,53,0.20703125
+ground_decoder.time_decoder.layers.4.linear1.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(2048, 256)",256,2.195291042327881,6.847441673278809,77,0.30078125,126,0.4921875
+ground_decoder.time_decoder.layers.4.linear2.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(256, 2048)",256,1.930980920791626,6.818034648895264,78,0.3046875,129,0.50390625
+ground_decoder.time_decoder.layers.4.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.3151863813400269,8.3880615234375,51,0.19921875,81,0.31640625
+ground_decoder.time_decoder.layers.4.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.7449154257774353,5.17816162109375,29,0.11328125,46,0.1796875
+ground_decoder.time_decoder.layers.5.cross_attn_image.in_proj_weight,ground_decoder,cross_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.3024884462356567,15.891133308410645,69,0.26953125,103,0.40234375
+ground_decoder.time_decoder.layers.5.cross_attn_image.out_proj.weight,ground_decoder,cross_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.6520319581031799,5.029764175415039,28,0.109375,47,0.18359375
+ground_decoder.time_decoder.layers.5.linear1.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(2048, 256)",256,1.969221591949463,5.829974174499512,79,0.30859375,129,0.50390625
+ground_decoder.time_decoder.layers.5.linear2.weight,ground_decoder,decoder FFN,TEMP_LR (decays to 0),"(256, 2048)",256,1.622301459312439,4.782319068908691,72,0.28125,128,0.5
+ground_decoder.time_decoder.layers.5.self_attn.in_proj_weight,ground_decoder,self_attn.in_proj (QKV fused),TEMP_LR (decays to 0),"(768, 256)",256,1.3436453342437744,9.153572082519531,48,0.1875,77,0.30078125
+ground_decoder.time_decoder.layers.5.self_attn.out_proj.weight,ground_decoder,self_attn.out_proj,TEMP_LR (decays to 0),"(256, 256)",256,0.6955718994140625,4.625947952270508,26,0.1015625,43,0.16796875
+ground_decoder.time_embed2.layers.0.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,2.981081008911133,4.026501655578613,29,0.11328125,51,0.19921875
+ground_decoder.time_embed2.layers.1.weight,ground_decoder,other,BASE_LR (stable),"(1, 256)",1,0.14383871853351593,1.0,1,1.0,1,1.0
+ground_decoder.time_fc.2.weight,ground_decoder,other,BASE_LR (stable),"(256, 256)",256,0.0006949676899239421,65.10279846191406,130,0.5078125,155,0.60546875
+ground_encoder.encoder.frame_cls.weight,ground_encoder,other,BASE_LR (stable),"(1, 256)",1,5.714964936487377e-05,1.0,1,1.0,1,1.0
+ground_encoder.encoder.local_pos_embed.weight,ground_encoder,other,BASE_LR (stable),"(1, 256)",1,5.5549349781358615e-05,1.0,1,1.0,1,1.0
+ground_encoder.encoder.spatial_layers.0.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,8.612266540527344,8.825735092163086,125,0.48828125,166,0.6484375
+ground_encoder.encoder.spatial_layers.0.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,9.026338577270508,26.81096839904785,137,0.53515625,177,0.69140625
+ground_encoder.encoder.spatial_layers.0.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,6.4646406173706055,22.485204696655273,99,0.38671875,133,0.51953125
+ground_encoder.encoder.spatial_layers.0.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,3.804231643676758,22.410184860229492,81,0.31640625,108,0.421875
+ground_encoder.encoder.spatial_layers.1.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,8.601190567016602,9.094493865966797,132,0.515625,171,0.66796875
+ground_encoder.encoder.spatial_layers.1.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,9.040776252746582,25.990083694458008,140,0.546875,180,0.703125
+ground_encoder.encoder.spatial_layers.1.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,6.06279993057251,16.670988082885742,105,0.41015625,141,0.55078125
+ground_encoder.encoder.spatial_layers.1.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,3.5518264770507812,18.146705627441406,83,0.32421875,109,0.42578125
+ground_encoder.encoder.spatial_layers.2.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,8.190072059631348,10.903250694274902,135,0.52734375,174,0.6796875
+ground_encoder.encoder.spatial_layers.2.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,8.254373550415039,19.023927688598633,135,0.52734375,176,0.6875
+ground_encoder.encoder.spatial_layers.2.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,5.731279373168945,18.574359893798828,112,0.4375,148,0.578125
+ground_encoder.encoder.spatial_layers.2.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,3.2218711376190186,17.92237091064453,78,0.3046875,104,0.40625
+ground_encoder.encoder.spatial_layers.3.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,8.490962982177734,11.451384544372559,133,0.51953125,173,0.67578125
+ground_encoder.encoder.spatial_layers.3.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,8.379403114318848,21.963947296142578,136,0.53125,176,0.6875
+ground_encoder.encoder.spatial_layers.3.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,5.260599136352539,18.199831008911133,105,0.41015625,141,0.55078125
+ground_encoder.encoder.spatial_layers.3.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.992725372314453,19.14230728149414,74,0.2890625,100,0.390625
+ground_encoder.encoder.spatial_layers.4.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,7.430066108703613,11.542484283447266,129,0.50390625,171,0.66796875
+ground_encoder.encoder.spatial_layers.4.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,7.166172981262207,21.41937828063965,124,0.484375,167,0.65234375
+ground_encoder.encoder.spatial_layers.4.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,4.729711055755615,18.006437301635742,99,0.38671875,134,0.5234375
+ground_encoder.encoder.spatial_layers.4.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.7211806774139404,18.36863136291504,70,0.2734375,95,0.37109375
+ground_encoder.encoder.spatial_layers.5.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,7.055476188659668,12.591507911682129,122,0.4765625,166,0.6484375
+ground_encoder.encoder.spatial_layers.5.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,6.808441162109375,9.657014846801758,125,0.48828125,170,0.6640625
+ground_encoder.encoder.spatial_layers.5.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,4.29672384262085,18.28472328186035,88,0.34375,123,0.48046875
+ground_encoder.encoder.spatial_layers.5.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,2.3153398036956787,15.219156265258789,62,0.2421875,85,0.33203125
+ground_encoder.encoder.temporal_layers.0.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,0.0009138577152043581,140.66265869140625,209,0.81640625,230,0.8984375
+ground_encoder.encoder.temporal_layers.0.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,0.0009124298230744898,139.87484741210938,209,0.81640625,230,0.8984375
+ground_encoder.encoder.temporal_layers.0.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,0.0008226435165852308,101.97146606445312,186,0.7265625,213,0.83203125
+ground_encoder.encoder.temporal_layers.0.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,0.0006905691116116941,62.03147506713867,130,0.5078125,156,0.609375
+ground_encoder.encoder.temporal_layers.1.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,0.0009142869967035949,139.30612182617188,209,0.81640625,230,0.8984375
+ground_encoder.encoder.temporal_layers.1.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,0.0009113969863392413,138.61544799804688,209,0.81640625,231,0.90234375
+ground_encoder.encoder.temporal_layers.1.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,0.0008308954420499504,103.84947967529297,186,0.7265625,213,0.83203125
+ground_encoder.encoder.temporal_layers.1.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,0.000696084345690906,62.78205871582031,130,0.5078125,155,0.60546875
+ground_encoder.encoder.temporal_layers.2.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,0.000914118776563555,139.52699279785156,209,0.81640625,230,0.8984375
+ground_encoder.encoder.temporal_layers.2.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,0.000911909097339958,138.3197021484375,209,0.81640625,231,0.90234375
+ground_encoder.encoder.temporal_layers.2.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,0.0008298804750666022,103.52867889404297,186,0.7265625,214,0.8359375
+ground_encoder.encoder.temporal_layers.2.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,0.0006915349513292313,65.34456634521484,130,0.5078125,155,0.60546875
+ground_encoder.encoder.temporal_layers.3.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,0.0009116446017287672,140.44808959960938,209,0.81640625,231,0.90234375
+ground_encoder.encoder.temporal_layers.3.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,0.0009132089326158166,140.9145965576172,209,0.81640625,231,0.90234375
+ground_encoder.encoder.temporal_layers.3.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,0.0008309882250614464,103.37345886230469,186,0.7265625,213,0.83203125
+ground_encoder.encoder.temporal_layers.3.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,0.0006952757248654962,62.41581726074219,130,0.5078125,155,0.60546875
+ground_encoder.encoder.temporal_layers.4.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,0.0009170653647743165,139.5186309814453,209,0.81640625,230,0.8984375
+ground_encoder.encoder.temporal_layers.4.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,0.000912574352696538,140.97415161132812,209,0.81640625,231,0.90234375
+ground_encoder.encoder.temporal_layers.4.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,0.0008279565954580903,104.06836700439453,186,0.7265625,213,0.83203125
+ground_encoder.encoder.temporal_layers.4.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,0.0007024345686659217,65.74191284179688,130,0.5078125,156,0.609375
+ground_encoder.encoder.temporal_layers.5.linear1.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(2048, 256)",256,0.0009161641937680542,139.26409912109375,209,0.81640625,231,0.90234375
+ground_encoder.encoder.temporal_layers.5.linear2.weight,ground_encoder,decoder FFN,BASE_LR (stable),"(256, 2048)",256,0.0009142037015408278,139.75120544433594,209,0.81640625,230,0.8984375
+ground_encoder.encoder.temporal_layers.5.self_attn.in_proj_weight,ground_encoder,self_attn.in_proj (QKV fused),BASE_LR (stable),"(768, 256)",256,0.0008236091816797853,102.82577514648438,186,0.7265625,213,0.83203125
+ground_encoder.encoder.temporal_layers.5.self_attn.out_proj.weight,ground_encoder,self_attn.out_proj,BASE_LR (stable),"(256, 256)",256,0.0006874790415167809,62.685455322265625,130,0.5078125,155,0.60546875
+ground_encoder.encoder.video_cls.weight,ground_encoder,other,BASE_LR (stable),"(1, 256)",1,5.7292905694339424e-05,1.0,1,1.0,1,1.0
+ground_encoder.fusion.weight,ground_encoder,other,BASE_LR (stable),"(256, 256)",256,0.0006997882737778127,62.851863861083984,130,0.5078125,155,0.60546875
+text_encoder.body.encoder.layer.0.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.5161272287368774,17.193605422973633,246,0.3203125,332,0.4322916666666667
+text_encoder.body.encoder.layer.0.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.5359148979187012,21.006040573120117,171,0.22265625,250,0.3255208333333333
+text_encoder.body.encoder.layer.0.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.5337998867034912,19.585378646850586,180,0.234375,256,0.3333333333333333
+text_encoder.body.encoder.layer.0.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.476966381072998,16.79637336730957,188,0.24479166666666666,271,0.3528645833333333
+text_encoder.body.encoder.layer.0.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.9650511741638184,9.515457153320312,360,0.46875,483,0.62890625
+text_encoder.body.encoder.layer.0.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.904090404510498,15.818774223327637,440,0.5729166666666666,554,0.7213541666666666
+text_encoder.body.encoder.layer.1.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.479533314704895,24.768489837646484,267,0.34765625,352,0.4583333333333333
+text_encoder.body.encoder.layer.1.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.4872703552246094,23.604263305664062,196,0.2552083333333333,277,0.3606770833333333
+text_encoder.body.encoder.layer.1.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.4768027067184448,26.192686080932617,196,0.2552083333333333,277,0.3606770833333333
+text_encoder.body.encoder.layer.1.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.4583691358566284,24.720861434936523,228,0.296875,314,0.4088541666666667
+text_encoder.body.encoder.layer.1.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.896246910095215,9.43038272857666,375,0.48828125,498,0.6484375
+text_encoder.body.encoder.layer.1.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.8221733570098877,20.707725524902344,448,0.5833333333333334,560,0.7291666666666666
+text_encoder.body.encoder.layer.10.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.4563608169555664,32.861122131347656,199,0.2591145833333333,281,0.3658854166666667
+text_encoder.body.encoder.layer.10.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.5082969665527344,18.54685401916504,177,0.23046875,259,0.3372395833333333
+text_encoder.body.encoder.layer.10.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.4950599670410156,15.120555877685547,168,0.21875,249,0.32421875
+text_encoder.body.encoder.layer.10.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.4197216033935547,18.76789665222168,201,0.26171875,285,0.37109375
+text_encoder.body.encoder.layer.10.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.9956421852111816,10.808162689208984,313,0.4075520833333333,451,0.5872395833333334
+text_encoder.body.encoder.layer.10.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.8579177856445312,23.141220092773438,325,0.4231770833333333,455,0.5924479166666666
+text_encoder.body.encoder.layer.11.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.4405945539474487,16.1712589263916,142,0.18489583333333334,218,0.2838541666666667
+text_encoder.body.encoder.layer.11.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.323760747909546,10.499524116516113,137,0.17838541666666666,215,0.2799479166666667
+text_encoder.body.encoder.layer.11.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.298883318901062,10.912421226501465,146,0.19010416666666666,225,0.29296875
+text_encoder.body.encoder.layer.11.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.4317772388458252,17.389610290527344,167,0.21744791666666666,250,0.3255208333333333
+text_encoder.body.encoder.layer.11.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.8572959899902344,7.282792568206787,325,0.4231770833333333,459,0.59765625
+text_encoder.body.encoder.layer.11.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.6693851947784424,17.396060943603516,82,0.10677083333333333,194,0.2526041666666667
+text_encoder.body.encoder.layer.2.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.4634895324707031,25.51691436767578,270,0.3515625,355,0.4622395833333333
+text_encoder.body.encoder.layer.2.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.4763481616973877,25.625436782836914,200,0.2604166666666667,282,0.3671875
+text_encoder.body.encoder.layer.2.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.4817630052566528,24.166505813598633,197,0.2565104166666667,279,0.36328125
+text_encoder.body.encoder.layer.2.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.438267707824707,22.870115280151367,241,0.3138020833333333,328,0.4270833333333333
+text_encoder.body.encoder.layer.2.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.908839464187622,10.455801963806152,391,0.5091145833333334,512,0.6666666666666666
+text_encoder.body.encoder.layer.2.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.8146474361419678,22.90334701538086,445,0.5794270833333334,558,0.7265625
+text_encoder.body.encoder.layer.3.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.4688506126403809,21.634004592895508,259,0.3372395833333333,344,0.4479166666666667
+text_encoder.body.encoder.layer.3.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.4840949773788452,26.371126174926758,201,0.26171875,284,0.3697916666666667
+text_encoder.body.encoder.layer.3.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.4791200160980225,20.97315788269043,200,0.2604166666666667,282,0.3671875
+text_encoder.body.encoder.layer.3.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.4355510473251343,23.087453842163086,237,0.30859375,324,0.421875
+text_encoder.body.encoder.layer.3.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.933426856994629,11.624423027038574,386,0.5026041666666666,510,0.6640625
+text_encoder.body.encoder.layer.3.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.8491954803466797,22.482267379760742,449,0.5846354166666666,561,0.73046875
+text_encoder.body.encoder.layer.4.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.4807575941085815,23.289779663085938,251,0.3268229166666667,336,0.4375
+text_encoder.body.encoder.layer.4.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.4747581481933594,21.556880950927734,204,0.265625,287,0.3736979166666667
+text_encoder.body.encoder.layer.4.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.4921526908874512,20.095722198486328,194,0.2526041666666667,277,0.3606770833333333
+text_encoder.body.encoder.layer.4.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.4414398670196533,18.80424690246582,234,0.3046875,321,0.41796875
+text_encoder.body.encoder.layer.4.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.966301918029785,11.724390029907227,389,0.5065104166666666,512,0.6666666666666666
+text_encoder.body.encoder.layer.4.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.8731234073638916,22.866252899169922,449,0.5846354166666666,561,0.73046875
+text_encoder.body.encoder.layer.5.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.4988397359848022,21.69609260559082,252,0.328125,338,0.4401041666666667
+text_encoder.body.encoder.layer.5.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.506730079650879,23.33914566040039,205,0.2669270833333333,288,0.375
+text_encoder.body.encoder.layer.5.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.5018686056137085,17.255990982055664,202,0.2630208333333333,285,0.37109375
+text_encoder.body.encoder.layer.5.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.4547672271728516,20.77899169921875,232,0.3020833333333333,319,0.4153645833333333
+text_encoder.body.encoder.layer.5.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.9515790939331055,11.308938026428223,391,0.5091145833333334,514,0.6692708333333334
+text_encoder.body.encoder.layer.5.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.8227226734161377,18.0313777923584,442,0.5755208333333334,556,0.7239583333333334
+text_encoder.body.encoder.layer.6.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.4692878723144531,21.47252655029297,250,0.3255208333333333,335,0.4361979166666667
+text_encoder.body.encoder.layer.6.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.462353229522705,21.59124183654785,205,0.2669270833333333,287,0.3736979166666667
+text_encoder.body.encoder.layer.6.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.4661734104156494,18.381385803222656,198,0.2578125,281,0.3658854166666667
+text_encoder.body.encoder.layer.6.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.4323971271514893,18.3867130279541,236,0.3072916666666667,323,0.4205729166666667
+text_encoder.body.encoder.layer.6.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.9215168952941895,11.778003692626953,393,0.51171875,515,0.6705729166666666
+text_encoder.body.encoder.layer.6.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.8204782009124756,20.873172760009766,437,0.5690104166666666,551,0.7174479166666666
+text_encoder.body.encoder.layer.7.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.4742980003356934,30.16532325744629,251,0.3268229166666667,336,0.4375
+text_encoder.body.encoder.layer.7.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.482607126235962,22.240808486938477,195,0.25390625,279,0.36328125
+text_encoder.body.encoder.layer.7.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.4862475395202637,19.289220809936523,188,0.24479166666666666,270,0.3515625
+text_encoder.body.encoder.layer.7.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.4458619356155396,25.02719497680664,240,0.3125,327,0.42578125
+text_encoder.body.encoder.layer.7.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.9503722190856934,13.16134262084961,388,0.5052083333333334,512,0.6666666666666666
+text_encoder.body.encoder.layer.7.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.869133234024048,21.85928726196289,423,0.55078125,540,0.703125
+text_encoder.body.encoder.layer.8.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.5063226222991943,39.30497360229492,239,0.3111979166666667,325,0.4231770833333333
+text_encoder.body.encoder.layer.8.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.529140830039978,17.111099243164062,191,0.24869791666666666,274,0.3567708333333333
+text_encoder.body.encoder.layer.8.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.543189525604248,16.929931640625,180,0.234375,262,0.3411458333333333
+text_encoder.body.encoder.layer.8.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.4736658334732056,20.211332321166992,233,0.3033854166666667,320,0.4166666666666667
+text_encoder.body.encoder.layer.8.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.9692695140838623,12.575729370117188,377,0.4908854166666667,503,0.6549479166666666
+text_encoder.body.encoder.layer.8.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.873767375946045,27.893022537231445,405,0.52734375,525,0.68359375
+text_encoder.body.encoder.layer.9.attention.output.dense.weight,text_encoder,BERT-style attn out_proj,TEXT_LR (decays to 0),"(768, 768)",768,1.4464880228042603,30.502588272094727,222,0.2890625,306,0.3984375
+text_encoder.body.encoder.layer.9.attention.self.key.weight,text_encoder,BERT-style Wk,TEXT_LR (decays to 0),"(768, 768)",768,1.4840426445007324,16.34588623046875,180,0.234375,263,0.3424479166666667
+text_encoder.body.encoder.layer.9.attention.self.query.weight,text_encoder,BERT-style Wq,TEXT_LR (decays to 0),"(768, 768)",768,1.492033839225769,17.392377853393555,173,0.22526041666666666,255,0.33203125
+text_encoder.body.encoder.layer.9.attention.self.value.weight,text_encoder,BERT-style Wv,TEXT_LR (decays to 0),"(768, 768)",768,1.420457363128662,20.032360076904297,220,0.2864583333333333,306,0.3984375
+text_encoder.body.encoder.layer.9.intermediate.dense.weight,text_encoder,BERT-style FFN (up),TEXT_LR (decays to 0),"(3072, 768)",768,2.941037178039551,11.9566011428833,354,0.4609375,485,0.6315104166666666
+text_encoder.body.encoder.layer.9.output.dense.weight,text_encoder,BERT-style FFN (down),TEXT_LR (decays to 0),"(768, 3072)",768,2.855586290359497,22.610069274902344,365,0.4752604166666667,491,0.6393229166666666
+text_encoder.body.pooler.dense.weight,text_encoder,other,TEXT_LR (decays to 0),"(768, 768)",768,1.1143092706333846e-05,1.8253072500228882,4,0.005208333333333333,6,0.0078125
+text_encoder.resizer.fc.weight,text_encoder,other,TEXT_LR (decays to 0),"(256, 768)",256,0.7421576976776123,17.6544132232666,85,0.33203125,124,0.484375

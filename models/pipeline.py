@@ -30,7 +30,10 @@ class CGSTVG(nn.Module):
         self.temp_embed = MLP(hidden_dim, hidden_dim, 2, 2, dropout=0.3)
         self.bbox_embed = MLP(hidden_dim, hidden_dim, 4, 3)
 
-        self.vid = vidswin_model("video_swin_t_p4w7", "video_swin_t_p4w7_k400_1k")
+        # cfg.MODEL.WEIGHT always points to a CG-STVG checkpoint that already
+        # includes the trained 'vid.*' weights, so the Kinetics-pretrained
+        # VidSwin load is redundant.
+        self.vid = vidswin_model("video_swin_t_p4w7", "video_swin_t_p4w7_k400_1k", pretrained=False)
         self.input_proj2 = nn.Conv2d(768, hidden_dim, kernel_size=1)
         for param in self.vid.parameters():
             param.requires_grad = False

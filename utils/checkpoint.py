@@ -119,72 +119,32 @@ class VSTGCheckpointer(object):
 
         return loaded
         
-    def _load_mdetr_weight(self, weight_dict):
-        load_mapping = {}
-        current_keys = sorted(list(self.model.state_dict().keys()))
-
-        for cur_key in current_keys:
-            
-            if cur_key.startswith('vis_encoder'):
-                load_mapping[cur_key] = cur_key.replace('vis_encoder', 'backbone')
-            
-            if cur_key.startswith('text_encoder'):
-                module_names = cur_key.split('.')
-                if 'body' in module_names:
-                    module_names.remove('body')
-                else:
-                    module_names.remove('text_encoder')
-                    
-                module_names.insert(0,'transformer')
-                load_mapping[cur_key] = '.'.join(module_names)
-                
-            if  cur_key.startswith('input_proj'):
-                load_mapping[cur_key] = cur_key
-            
-            if cur_key.startswith('bbox_embed'):
-                load_mapping[cur_key] = cur_key
-                    
-            if cur_key.startswith('ground_encoder'):
-                # ground_encoder.encoder.spatial_layers
-                module_names = cur_key.split('.')
-                if "spatial_layers" in module_names:
-                    module_names.remove("ground_encoder")
-                    module_names.insert(0,'transformer')
-                    module_names.remove("spatial_layers")
-                    module_names.insert(2,'layers')
-                    load_mapping[cur_key] = '.'.join(module_names)
-
-            if cur_key.startswith('ground_decoder'):
-                module_names = cur_key.split('.')
-                module_names.remove("ground_decoder")
-                module_names.insert(0,'transformer')
-                load_mapping[cur_key] = '.'.join(module_names)
-                
-        loaded_dict = {}
-        for key in load_mapping:
-            if load_mapping[key] in weight_dict.keys():
-                loaded_dict[key] = weight_dict[load_mapping[key]]
-
-        # for key in current_keys:
-        #     if key not in loaded_dict.keys():
-        #         print(key)
-
-        self.model.load_state_dict(loaded_dict, strict=False)
-
     def _load_pretrained(self,state_dict):
         model_key = 'model'
         if "model_ema" in state_dict:
             model_key = 'model_ema'
-        
+
         if self.is_train:
-            # Initialized with the pretrained model weight
-            self._load_mdetr_weight(state_dict[model_key])
-            if 'args' in state_dict.keys():
-                state_dict.pop('args')
-            if 'epoch' in state_dict.keys():
-                state_dict.pop('epoch')
-            if 'optimizer' in state_dict.keys():
-                state_dict.pop('optimizer')
+            # cfg.MODEL.WEIGHT is always a CG-STVG checkpoint (i.e. a prior
+            # self.model.state_dict()), so its keys already match this model's
+            # own naming and can be loaded directly.
+            weight_dict = state_dict[model_key]
+            current_keys = self.model.state_dict().keys()
+            missing, unexpected = self.model.load_state_dict(weight_dict, strict=False)
+            self.logger.info(
+                "Loaded {}/{} params from checkpoint ({} missing, {} unexpected)".format(
+                    len(current_keys) - len(missing), len(current_keys), len(missing), len(unexpected)
+                )
+            )
+            # This is a fresh transfer-learning load (not resuming an interrupted
+            # run of *this* training, see has_checkpoint() in _load_model), so
+            # drop the source run's own bookkeeping instead of inheriting it -
+            # otherwise a stale 'iteration' from vidstg.pth (e.g. 12610) becomes
+            # this run's start_iter and can make IterationBasedBatchSampler skip
+            # straight past a short probe run's num_iterations, yielding zero batches.
+            for key in ('args', 'epoch', 'optimizer', 'iteration'):
+                if key in state_dict.keys():
+                    state_dict.pop(key)
         else:
             # Used For Evaluation and Inference, Load trained Checkpoint
             self.model.load_state_dict(state_dict[model_key])
